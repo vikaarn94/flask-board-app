@@ -1,0 +1,9 @@
+# virtual environment
+venv/
+.env
+.venv
+
+# compiled python files
+__pychace__/
+*.pyc
+*.pyo
